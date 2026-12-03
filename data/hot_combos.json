@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 10:07",
-  "today_count": 5,
+  "updated_at": "2026-12-03 16:10",
+  "today_count": 8,
   "count": 143,
   "items": [
     {
@@ -11,7 +11,7 @@
       "is_hot_badge": false,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-03",
-      "seen_count": 17,
+      "seen_count": 18,
       "today": true
     },
     {
@@ -22,7 +22,7 @@
       "is_hot_badge": false,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-03",
-      "seen_count": 10,
+      "seen_count": 11,
       "today": true
     },
     {
@@ -33,7 +33,7 @@
       "is_hot_badge": false,
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-03",
-      "seen_count": 9,
+      "seen_count": 10,
       "today": true
     },
     {
@@ -44,7 +44,7 @@
       "is_hot_badge": false,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-03",
-      "seen_count": 32,
+      "seen_count": 33,
       "today": true
     },
     {
@@ -55,7 +55,7 @@
       "is_hot_badge": false,
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-03",
-      "seen_count": 9,
+      "seen_count": 10,
       "today": true
     },
     {
@@ -65,9 +65,31 @@
       "seed": "연예인 영양제",
       "is_hot_badge": false,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-02",
-      "seen_count": 21,
-      "today": false
+      "last_seen": "2026-12-03",
+      "seen_count": 22,
+      "today": true
+    },
+    {
+      "keyword": "한가인 알부민",
+      "search_volume": 40,
+      "comp_idx": "낮음",
+      "seed": "알부민",
+      "is_hot_badge": false,
+      "first_seen": "2026-09-29",
+      "last_seen": "2026-12-03",
+      "seen_count": 73,
+      "today": true
+    },
+    {
+      "keyword": "리즈 위고비",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "연예인 다이어트",
+      "is_hot_badge": false,
+      "first_seen": "2026-07-04",
+      "last_seen": "2026-12-03",
+      "seen_count": 67,
+      "today": true
     },
     {
       "keyword": "나르샤 통풍",
@@ -78,28 +100,6 @@
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "seen_count": 1,
-      "today": false
-    },
-    {
-      "keyword": "한가인 알부민",
-      "search_volume": 40,
-      "comp_idx": "낮음",
-      "seed": "알부민",
-      "is_hot_badge": false,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-12-02",
-      "seen_count": 72,
-      "today": false
-    },
-    {
-      "keyword": "리즈 위고비",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "연예인 다이어트",
-      "is_hot_badge": false,
-      "first_seen": "2026-07-04",
-      "last_seen": "2026-12-02",
-      "seen_count": 66,
       "today": false
     },
     {
