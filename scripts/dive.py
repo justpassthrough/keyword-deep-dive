@@ -49,6 +49,25 @@ DATALAB_DAILY_LIMIT = 1000
 RUNS_PER_DAY = 2   # 07:30·19:00 (13:00 회차는 2026-09-18 제거 — daily_dive.yml 참고)
 _api_counter = {"datalab": 0, "search": 0}
 
+# ── 거의 빈 스캔은 저장하지 않는다 (2026-12-08) ─────────────
+# 12-08 14:30 회차가 끊긴 망에서 뿌리 88개 중 7개만 읽고도 latest.json 을 덮어썼다(2.1MB → 22KB, 추천 0칸).
+# 저장하지 않고 실패로 끝내면 run_local.py 가 커밋·push 를 건너뛰고, latest.json 의 시각이 그대로라
+# 메우기 회차(run_local.py catchup, 04:00·16:00)가 알아서 다시 돈다. 읽는 쪽(블로그)은 이전 스캔을 계속 쓴다.
+MIN_ROOT_COVERAGE = 0.5   # 읽힌 뿌리가 목록의 이 비율보다 적으면 저장하지 않는다
+THIN_SCAN_EXIT = 3
+
+
+def thin_scan_reason(n_roots, n_done, n_recs):
+    """스캔이 저장하기엔 너무 비었으면 그 까닭을, 아니면 None.
+    뿌리 몇 개가 빠진 스캔(예: 86/88)은 그대로 저장한다 — 여기서 막는 것은 망이 죽어 거의 못 읽은 스캔뿐."""
+    if n_roots < 10:
+        return None   # 뿌리 몇 개만 놓고 도는 시험 실행은 판단하지 않는다
+    if n_done < n_roots * MIN_ROOT_COVERAGE:
+        return f"뿌리 {n_roots}개 중 {n_done}개만 읽힘"
+    if n_recs == 0:
+        return f"추천이 0칸(읽힌 뿌리 {n_done}/{n_roots})"
+    return None
+
 # ── 약사 가치 판단 상수 ──────────────────────────────────
 HIGH_PHARMA = ["부작용", "상호작용", "같이", "복용", "금기", "용량", "처방",
                "성분", "원리", "차이", "비교", "위험", "주의"]
@@ -1580,6 +1599,13 @@ def main():
     if today_pick:
         print(f"  🎯 지금 당장 쓸 1순위: {today_pick.get('keyword')} "
               f"(검색 {today_pick.get('search_volume')}, 기회 {today_pick.get('recommend_score')})")
+
+    # ── 거의 빈 스캔이면 여기서 멈춘다 (아래의 뿌리 생명주기·latest.json·히스토리 저장을 모두 건너뜀) ──
+    thin = thin_scan_reason(len(roots), len(all_results), len(top_recommendations))
+    if thin:
+        print(f"\n[중단] 스캔이 거의 비어 저장하지 않습니다 — {thin}.")
+        print("  네트워크가 끊겼을 가능성이 큽니다. latest.json·root_keywords.json 은 이전 그대로 둡니다.")
+        sys.exit(THIN_SCAN_EXIT)
 
     # ── 미확인 후보 정리 ──
     unidentified_list = [
