@@ -1,28 +1,116 @@
 {
-  "updated_at": "2026-12-08 16:10",
-  "today_count": 9,
+  "updated_at": "2026-12-09 16:10",
+  "today_count": 10,
   "count": 144,
   "items": [
     {
+      "keyword": "통풍 원인",
+      "search_volume": 8680,
+      "comp_idx": "높음",
+      "seed": "통풍",
+      "is_hot_badge": false,
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-09",
+      "seen_count": 7,
+      "today": true
+    },
+    {
       "keyword": "코엔 삼백초",
-      "search_volume": 8550,
+      "search_volume": 8020,
       "comp_idx": "중간",
       "seed": "삼백초",
       "is_hot_badge": false,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-08",
-      "seen_count": 19,
+      "last_seen": "2026-12-09",
+      "seen_count": 20,
       "today": true
     },
     {
       "keyword": "코엔삼백초",
-      "search_volume": 8550,
+      "search_volume": 8020,
       "comp_idx": "중간",
       "seed": "삼백초",
       "is_hot_badge": false,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-08",
-      "seen_count": 18,
+      "last_seen": "2026-12-09",
+      "seen_count": 19,
+      "today": true
+    },
+    {
+      "keyword": "신동 다이어트",
+      "search_volume": 6440,
+      "comp_idx": "낮음",
+      "seed": "다이어트",
+      "is_hot_badge": false,
+      "first_seen": "2026-07-31",
+      "last_seen": "2026-12-09",
+      "seen_count": 3,
+      "today": true
+    },
+    {
+      "keyword": "이서진 갱년기",
+      "search_volume": 340,
+      "comp_idx": "낮음",
+      "seed": "갱년기 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-09",
+      "seen_count": 22,
+      "today": true
+    },
+    {
+      "keyword": "한지민 갱년기",
+      "search_volume": 240,
+      "comp_idx": "낮음",
+      "seed": "갱년기 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-09",
+      "seen_count": 21,
+      "today": true
+    },
+    {
+      "keyword": "조승우 갱년기",
+      "search_volume": 210,
+      "comp_idx": "낮음",
+      "seed": "갱년기 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-09",
+      "seen_count": 20,
+      "today": true
+    },
+    {
+      "keyword": "장나라 비타민",
+      "search_volume": 80,
+      "comp_idx": "낮음",
+      "seed": "연예인 영양제",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-09",
+      "seen_count": 32,
+      "today": true
+    },
+    {
+      "keyword": "한가인 알부민",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "글루타치온 주사",
+      "is_hot_badge": false,
+      "first_seen": "2026-09-29",
+      "last_seen": "2026-12-09",
+      "seen_count": 83,
+      "today": true
+    },
+    {
+      "keyword": "랄랄 마운자로",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "연예인 다이어트",
+      "is_hot_badge": false,
+      "first_seen": "2026-07-04",
+      "last_seen": "2026-12-09",
+      "seen_count": 105,
       "today": true
     },
     {
@@ -34,73 +122,7 @@
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-08",
       "seen_count": 4,
-      "today": true
-    },
-    {
-      "keyword": "이서진 갱년기",
-      "search_volume": 330,
-      "comp_idx": "낮음",
-      "seed": "갱년기 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-08",
-      "seen_count": 21,
-      "today": true
-    },
-    {
-      "keyword": "한지민 갱년기",
-      "search_volume": 240,
-      "comp_idx": "낮음",
-      "seed": "갱년기 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "seen_count": 20,
-      "today": true
-    },
-    {
-      "keyword": "조승우 갱년기",
-      "search_volume": 210,
-      "comp_idx": "낮음",
-      "seed": "갱년기 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "seen_count": 19,
-      "today": true
-    },
-    {
-      "keyword": "장나라 비타민",
-      "search_volume": 80,
-      "comp_idx": "낮음",
-      "seed": "연예인 영양제",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-08",
-      "seen_count": 31,
-      "today": true
-    },
-    {
-      "keyword": "한가인 알부민",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "알부민",
-      "is_hot_badge": false,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-12-08",
-      "seen_count": 82,
-      "today": true
-    },
-    {
-      "keyword": "랄랄 마운자로",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "연예인 다이어트",
-      "is_hot_badge": false,
-      "first_seen": "2026-07-04",
-      "last_seen": "2026-12-08",
-      "seen_count": 104,
-      "today": true
+      "today": false
     },
     {
       "keyword": "여에스더 오메가3",
@@ -166,17 +188,6 @@
       "first_seen": "2026-11-15",
       "last_seen": "2026-12-02",
       "seen_count": 20,
-      "today": false
-    },
-    {
-      "keyword": "통풍 원인",
-      "search_volume": 8770,
-      "comp_idx": "높음",
-      "seed": "통풍",
-      "is_hot_badge": false,
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-01",
-      "seen_count": 6,
       "today": false
     },
     {
@@ -1468,17 +1479,6 @@
       "first_seen": "2026-07-20",
       "last_seen": "2026-08-04",
       "seen_count": 19,
-      "today": false
-    },
-    {
-      "keyword": "신동 다이어트",
-      "search_volume": 7210,
-      "comp_idx": "낮음",
-      "seed": "다이어트",
-      "is_hot_badge": true,
-      "first_seen": "2026-07-31",
-      "last_seen": "2026-07-31",
-      "seen_count": 2,
       "today": false
     },
     {
