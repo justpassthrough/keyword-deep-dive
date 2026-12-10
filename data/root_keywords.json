@@ -915,6 +915,46 @@
       "added": "2026-12-03",
       "last_active": "2026-12-10",
       "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "단백질 보충제",
+      "category": "탈모치료",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-10",
+      "last_active": "2026-12-10",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "퀘르포민정",
+      "category": "비만치료제",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-10",
+      "last_active": "2026-12-10",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "마테",
+      "category": "기타",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-10",
+      "last_active": "2026-12-10",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "테아닌",
+      "category": "영양제",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-10",
+      "last_active": "2026-12-10",
+      "consecutive_dormant_weeks": 0
     }
   ]
 }
