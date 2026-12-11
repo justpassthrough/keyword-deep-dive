@@ -1,19 +1,8 @@
 {
-  "updated_at": "2026-12-10 16:10",
-  "today_count": 9,
+  "updated_at": "2026-12-11 10:10",
+  "today_count": 8,
   "count": 145,
   "items": [
-    {
-      "keyword": "통풍 원인",
-      "search_volume": 8680,
-      "comp_idx": "높음",
-      "seed": "통풍",
-      "is_hot_badge": false,
-      "first_seen": "2026-10-19",
-      "last_seen": "2026-12-10",
-      "seen_count": 9,
-      "today": true
-    },
     {
       "keyword": "이서진 갱년기",
       "search_volume": 340,
@@ -21,8 +10,8 @@
       "seed": "갱년기 고백",
       "is_hot_badge": false,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-10",
-      "seen_count": 24,
+      "last_seen": "2026-12-11",
+      "seen_count": 25,
       "today": true
     },
     {
@@ -32,8 +21,8 @@
       "seed": "갱년기 고백",
       "is_hot_badge": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "seen_count": 23,
+      "last_seen": "2026-12-11",
+      "seen_count": 24,
       "today": true
     },
     {
@@ -43,8 +32,19 @@
       "seed": "갱년기 고백",
       "is_hot_badge": false,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-10",
-      "seen_count": 22,
+      "last_seen": "2026-12-11",
+      "seen_count": 23,
+      "today": true
+    },
+    {
+      "keyword": "조현아 위고비",
+      "search_volume": 110,
+      "comp_idx": "낮음",
+      "seed": "다이어트 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-06-26",
+      "last_seen": "2026-12-11",
+      "seen_count": 100,
       "today": true
     },
     {
@@ -54,19 +54,8 @@
       "seed": "연예인 영양제",
       "is_hot_badge": false,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-10",
-      "seen_count": 34,
-      "today": true
-    },
-    {
-      "keyword": "조현아 위고비",
-      "search_volume": 40,
-      "comp_idx": "낮음",
-      "seed": "다이어트 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-06-26",
-      "last_seen": "2026-12-10",
-      "seen_count": 99,
+      "last_seen": "2026-12-11",
+      "seen_count": 35,
       "today": true
     },
     {
@@ -76,8 +65,8 @@
       "seed": "글루타치온 주사",
       "is_hot_badge": false,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-10",
-      "seen_count": 85,
+      "last_seen": "2026-12-11",
+      "seen_count": 86,
       "today": true
     },
     {
@@ -87,8 +76,8 @@
       "seed": "연예인 다이어트",
       "is_hot_badge": false,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-12-10",
-      "seen_count": 107,
+      "last_seen": "2026-12-11",
+      "seen_count": 108,
       "today": true
     },
     {
@@ -98,9 +87,20 @@
       "seed": "마운자로",
       "is_hot_badge": false,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "seen_count": 1,
+      "last_seen": "2026-12-11",
+      "seen_count": 2,
       "today": true
+    },
+    {
+      "keyword": "통풍 원인",
+      "search_volume": 8680,
+      "comp_idx": "높음",
+      "seed": "통풍",
+      "is_hot_badge": false,
+      "first_seen": "2026-10-19",
+      "last_seen": "2026-12-10",
+      "seen_count": 9,
+      "today": false
     },
     {
       "keyword": "코엔 삼백초",
