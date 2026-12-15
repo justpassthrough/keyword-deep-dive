@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T18:45:35.533Z",
- "source_scan": "2026-12-15 03:29",
+ "updated_at": "2026-12-15T06:45:34.122Z",
+ "source_scan": "2026-12-15 15:28",
  "items": {
   "저스트글로우": {
    "checked_at": "2026-12-13T18:44:04.143Z",
@@ -41,7 +41,7 @@
    "shop_above_blog": true
   },
   "YDY베르베린": {
-   "checked_at": "2026-12-11T18:43:40.503Z",
+   "checked_at": "2026-12-15T06:44:51.177Z",
    "status": 200,
    "blog_top": [
     {
@@ -58,19 +58,14 @@
      "blog": "dbongpalb",
      "age_days": 21,
      "title": "YDY 베르베린 파이토좀 정품 구매처, 주문 전에 확인할 3가지"
-    },
-    {
-     "blog": "skybanner",
-     "age_days": 4,
-     "title": "베르베린 효능과 부작용, 복용법과 제품 고르는 법"
     }
    ],
    "median_age_days": 21,
-   "fresh_30d": 4,
+   "fresh_30d": 3,
    "my_rank": null,
-   "first_blog_y": 7256,
-   "shop_y": 1393,
-   "ad_y": 1713,
+   "first_blog_y": 7938,
+   "shop_y": 1417,
+   "ad_y": 1737,
    "shop_above_blog": true
   },
   "임산부유산균": {
@@ -776,18 +771,13 @@
    "shop_above_blog": false
   },
   "코엔자임Q10효능": {
-   "checked_at": "2026-12-09T18:42:21.451Z",
+   "checked_at": "2026-12-15T06:44:37.706Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "ksj720508",
-     "age_days": 57,
+     "age_days": 63,
      "title": "2026.10.14."
-    },
-    {
-     "blog": "tonyforlife",
-     "age_days": 14,
-     "title": "코엔자임Q10 효능 하이퍼셀 제품 선택기준과 3개월 챙겨먹은 후기"
     },
     {
      "blog": "ddoni_mom",
@@ -796,29 +786,19 @@
     },
     {
      "blog": "lovelymmmmee",
-     "age_days": 21,
+     "age_days": 28,
      "title": "처음 먹는 코엔자임Q10 효능 총정리 복용법과 추천 기준"
     },
     {
      "blog": "joy61062",
-     "age_days": 14,
+     "age_days": 21,
      "title": "코큐텐 효능 흡수율 높이는 섭취 방법과 코엔자임 Q10 선택 기준 정리"
-    },
-    {
-     "blog": "xyrho9",
-     "age_days": 28,
-     "title": "코엔자임 Q10 효능 코큐텐 혈행개선 가능할까 후기 확인"
-    },
-    {
-     "blog": "el512",
-     "age_days": 14,
-     "title": "코큐텐 효능, 코엔자임Q10 부족하면 생기는 변화"
     }
    ],
-   "median_age_days": 14,
-   "fresh_30d": 4,
+   "median_age_days": 28,
+   "fresh_30d": 3,
    "my_rank": null,
-   "first_blog_y": 4529,
+   "first_blog_y": 4710,
    "shop_y": null,
    "ad_y": null,
    "shop_above_blog": false
@@ -862,17 +842,22 @@
    "shop_above_blog": false
   },
   "마운자로후기": {
-   "checked_at": "2026-12-11T18:45:27.049Z",
+   "checked_at": "2026-12-15T06:45:23.927Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "alltimes1004",
-     "age_days": 14,
+     "age_days": 21,
      "title": "마운자로 가격 처방 후기, 직접 병원에 가서 결제해 보니"
     },
     {
+     "blog": "ksj720508",
+     "age_days": 28,
+     "title": "위고비 마운자로 가격 효과 차이 -13kg 후기"
+    },
+    {
      "blog": "lovely0477",
-     "age_days": 7,
+     "age_days": 14,
      "title": "마운자로 가격 위고비 부작용 2.5mg 주사 방법 처방 후기"
     },
     {
@@ -881,63 +866,48 @@
      "title": "2일차 마운자로 후기 2.5mg 1펜, 마운자로 사용법 꿀팁 공유!"
     },
     {
-     "blog": "ksj720508",
-     "age_days": 28,
-     "title": "위고비 마운자로 가격 효과 차이 -13kg 후기"
-    },
-    {
      "blog": "beautyroutine911",
-     "age_days": 14,
+     "age_days": 21,
      "title": "마운자로 단약 2달차 요요 +5kg 겪고 복구한 솔직 후기"
     }
    ],
-   "median_age_days": 14,
+   "median_age_days": 21,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 3983,
+   "first_blog_y": 4840,
    "shop_y": 352,
    "ad_y": null,
    "shop_above_blog": true
   },
   "위고비마운자로차이": {
-   "checked_at": "2026-12-11T18:44:59.984Z",
+   "checked_at": "2026-12-15T06:45:17.486Z",
    "status": 200,
    "blog_top": [
+    {
+     "blog": "ksj720508",
+     "age_days": 5,
+     "title": "위고비 마운자로 가격 비교 효과 후기 (부작용 요요)"
+    },
     {
      "blog": "lee700415",
      "age_days": 21,
      "title": "마운자로 진짜 효과있을까? 마운자로와 위고비 차이. 부작용 정리"
     },
     {
-     "blog": "sujung3137",
-     "age_days": 28,
-     "title": "위고비 마운자로 차이, 감량률만 보면 놓치는 것들!"
-    },
-    {
      "blog": "nicenet",
-     "age_days": 6,
+     "age_days": 14,
      "title": "요즘 화제인 다이어트약, 위고비 마운자로 차이"
     },
     {
      "blog": "lovely0477",
-     "age_days": 7,
+     "age_days": 14,
      "title": "마운자로 가격 위고비 부작용 2.5mg 주사 방법 처방 후기"
-    },
-    {
-     "blog": "daywell_yongsan",
-     "age_days": 1,
-     "title": "용산역 다이어트병원에서 알려드리는 위고비 vs 마운자로 vs 에페 차이 비교"
-    },
-    {
-     "blog": "rhks50",
-     "age_days": 1,
-     "title": "위고비와 마운자로 비교: 성분 구조와 작용 방식의 핵심 차이"
     }
    ],
-   "median_age_days": 7,
-   "fresh_30d": 5,
+   "median_age_days": 14,
+   "fresh_30d": 4,
    "my_rank": null,
-   "first_blog_y": 4322,
+   "first_blog_y": 4987,
    "shop_y": null,
    "ad_y": null,
    "shop_above_blog": false
@@ -1378,51 +1348,41 @@
    "shop_above_blog": false
   },
   "에버콜라겐": {
-   "checked_at": "2026-12-07T07:15:13.075Z",
+   "checked_at": "2026-12-15T06:43:09.062Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "mayo0320",
+     "blog": "fashon1",
      "age_days": 0,
-     "title": "먹는 피부 콜라겐 추천 에버콜라겐 인앤업비오틴업 GPH콜라겐으로 관리"
+     "title": "‘에버콜라겐’ SWITCH TO GPH 콜라겐 캠페인"
     },
     {
-     "blog": "haha1126gk",
-     "age_days": 6,
-     "title": "에버콜라겐 인앤업 비오틴 업이 뭔가 다른 이유는 GPH콜라겐 때문?"
-    },
-    {
-     "blog": "teatree725",
-     "age_days": 6,
-     "title": "5년째 챙기는 에버콜라겐 인앤업 비오틴 업 GPH콜라겐 선택한 이유"
-    },
-    {
-     "blog": "alwn0622",
-     "age_days": 3,
-     "title": "다시 찾은 에버콜라겐 인앤업 비오틴 업 GPH콜라겐 추천"
-    },
-    {
-     "blog": "syokolla",
-     "age_days": 6,
-     "title": "GPH콜라겐 역시 나와 찰떡인 에버콜라겐 인앤업 비오틴 업"
-    },
-    {
-     "blog": "carely_",
+     "blog": "yulkkob0313",
      "age_days": 1,
-     "title": "에버콜라겐 GPH 콜라겐 CJ온스타일 홈쇼핑 방송 타임레티놀A 추천, 식약처 인정 2중 기능성"
+     "title": "GPH콜라겐으로 선택한 이유, 10년째 꾸준히 섭취한 에버콜라겐 인앤업 비오틴 업"
     },
     {
-     "blog": "feelgoodagain",
-     "age_days": 4,
-     "title": "에버콜라겐 스킨 앤 헤어 먹어본 솔직 후기"
+     "blog": "rubi0815",
+     "age_days": 1,
+     "title": "먹는콜라겐 추천, 4년째 찾는 에버콜라겐 인앤업 비오틴 업"
+    },
+    {
+     "blog": "qhfka258",
+     "age_days": 14,
+     "title": "5개월 만에 다시 찾은 에버콜라겐 인앤업 비오틴 업, GPH콜라겐 선택 이유"
+    },
+    {
+     "blog": "mayo0320",
+     "age_days": 14,
+     "title": "먹는 피부 콜라겐 추천 에버콜라겐 인앤업비오틴업 GPH콜라겐으로 관리"
     }
    ],
-   "median_age_days": 6,
+   "median_age_days": 1,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 8215,
+   "first_blog_y": 9173,
    "shop_y": 500,
-   "ad_y": 847,
+   "ad_y": 844,
    "shop_above_blog": true
   },
   "NMN효능": {
@@ -1522,41 +1482,41 @@
    "shop_above_blog": true
   },
   "락토핏골드": {
-   "checked_at": "2026-12-11T18:43:06.777Z",
+   "checked_at": "2026-12-15T06:44:24.224Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "jungpharm10",
+     "blog": "skydwarf",
+     "age_days": 0,
+     "title": "락토핏골드 더블세트, '1등'의 기준부터 '보장균수 2배'의 근거까지 꼼꼼하게!"
+    },
+    {
+     "blog": "horangstar",
      "age_days": 1,
-     "title": "락토핏 골드 vs 코어, 둘 다 40억인데 뭐가 다를까?"
+     "title": "락토핏 맥스19 유산균과 락토핏 골드, 균주와 함량 비교"
     },
     {
-     "blog": "wjtkdud3",
+     "blog": "earthingon",
      "age_days": 1,
-     "title": "다이소 생유산균 락토핏 골드 5,000원 성분(프로바이오틱스 40억·아연)·먹는법·주의사항 총정리!"
+     "title": "다이소 건강기능식품 리뷰 1편｜락토핏 골드 유산균 40억 CFU, 어떤 성분이 들어 있고 어디에 좋을...."
     },
     {
-     "blog": "ordinaryday_s",
+     "blog": "siczz",
+     "age_days": 1,
+     "title": "종근당건강 락토핏 골드 특가 캐시워크 돈버는퀴즈 정답 헬씨칸바이탈 증정 혜택 정리"
+    },
+    {
+     "blog": "hawoohawoo7",
      "age_days": 2,
-     "title": "[종근당건강] 생유산균 락토핏 골드 올 뉴✨ | 내돈내산 후기 | 데일리 유산균 추천"
-    },
-    {
-     "blog": "rhrh4864",
-     "age_days": 2,
-     "title": "락토핏 골드 20억이에요 40억이에요? 같은 이름인데 숫자 다른 이유, 뒷면 5칸만 보면 정리 끝(보장..."
-    },
-    {
-     "blog": "pheww_0",
-     "age_days": 5,
-     "title": "[선물추천] 부모님·직장 동료 건강 선물로 딱! 락토핏 골드 3통 + 30포 추천"
+     "title": "네 가지 다 직접 먹어보고 내린 결론, 내 입맛엔 역시 골드가 원픽! 락토핏 유산균 골드 당케어 로...."
     }
    ],
-   "median_age_days": 2,
+   "median_age_days": 1,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 8752,
-   "shop_y": 2212,
-   "ad_y": 2637,
+   "first_blog_y": 8791,
+   "shop_y": 2132,
+   "ad_y": 2557,
    "shop_above_blog": true
   },
   "마운자로위고비차이": {
@@ -2048,51 +2008,26 @@
    "shop_above_blog": false
   },
   "쏘팔메토효능": {
-   "checked_at": "2026-12-11T18:44:00.486Z",
+   "checked_at": "2026-12-15T06:44:44.488Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "zzzbina",
-     "age_days": 14,
+     "age_days": 21,
      "title": "쏘팔메토, 40대 남편에게 챙겨주는 영양"
     },
     {
-     "blog": "zzzbina",
-     "age_days": 1,
-     "title": "쏘팔메토 효능, 시아버님 건강 생각하며 살펴본 전립선 관리"
-    },
-    {
-     "blog": "goodjoyful",
+     "blog": "ifdream01",
      "age_days": 28,
-     "title": "40대 남편에게 쏘팔메토를 선물했더니 로르산 성분 좋아해"
-    },
-    {
-     "blog": "tonyforlife",
-     "age_days": 28,
-     "title": "쏘팔메토 효능 직접 따져보고 고른 전립선 영양제 석 달 후기"
-    },
-    {
-     "blog": "k-dodo-",
-     "age_days": 14,
-     "title": "쏘팔메토 효능과 부작용, 전립선 영양제 선택기준 총정리"
-    },
-    {
-     "blog": "alswldi57",
-     "age_days": 1,
-     "title": "쏘팔메토 효능, 아버지께 선물하기 전 무엇부터 확인할까?"
-    },
-    {
-     "blog": "myni_korea",
-     "age_days": null,
-     "title": "마이니 MyNi Korea"
+     "title": "쏘팔메토 효능, 소변 때문에 찾았다면 부작용까지 살펴보세요"
     }
    ],
-   "median_age_days": 14,
-   "fresh_30d": 5,
+   "median_age_days": 28,
+   "fresh_30d": 2,
    "my_rank": null,
-   "first_blog_y": 8706,
-   "shop_y": 2617,
-   "ad_y": 2897,
+   "first_blog_y": 8420,
+   "shop_y": 2956,
+   "ad_y": 3236,
    "shop_above_blog": true
   },
   "오젬픽페이스": {
@@ -3423,49 +3358,39 @@
    "shop_above_blog": true
   },
   "뉴벨라글루타치온": {
-   "checked_at": "2026-12-05T18:44:56.021Z",
+   "checked_at": "2026-12-15T06:44:17.193Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "yazeyazasu",
-     "age_days": 39,
-     "title": "2026.10.28."
-    },
-    {
-     "blog": "hyeroomysoodal",
-     "age_days": 28,
-     "title": "피부미백 뉴벨라 글루타치온 정 후기"
-    },
-    {
-     "blog": "bunny_bin99",
-     "age_days": 28,
-     "title": "뉴벨라 글루타치온 솔직후기:: 신혼여행 후 피부 하얘지는 법 공개"
-    },
-    {
-     "blog": "dahimo_log",
-     "age_days": 32,
-     "title": "2026.11.04."
-    },
-    {
-     "blog": "aaaqq177",
-     "age_days": 39,
-     "title": "2026.10.28."
-    },
-    {
-     "blog": "gkssk4827",
-     "age_days": 40,
-     "title": "2026.10.27."
+     "blog": "ekdus3414",
+     "age_days": 7,
+     "title": "[뉴벨라] 먹으면 하애질까? (내돈내산)"
     },
     {
      "blog": "thdusdlrhdi",
-     "age_days": 52,
+     "age_days": 62,
      "title": "2026.10.15."
+    },
+    {
+     "blog": "aaaqq177",
+     "age_days": 49,
+     "title": "2026.10.28."
+    },
+    {
+     "blog": "mullido00",
+     "age_days": 40,
+     "title": "2026.11.06."
+    },
+    {
+     "blog": "rosenana502",
+     "age_days": 85,
+     "title": "2026.09.22."
     }
    ],
-   "median_age_days": 32,
-   "fresh_30d": 2,
+   "median_age_days": 49,
+   "fresh_30d": 1,
    "my_rank": null,
-   "first_blog_y": 5238,
+   "first_blog_y": 5685,
    "shop_y": 500,
    "ad_y": 833,
    "shop_above_blog": true
@@ -3972,7 +3897,7 @@
    "shop_above_blog": false
   },
   "마운자로처방기준": {
-   "checked_at": "2026-12-11T18:44:53.352Z",
+   "checked_at": "2026-12-15T06:45:10.941Z",
    "status": 200,
    "blog_top": [
     {
@@ -3982,13 +3907,8 @@
     },
     {
      "blog": "ant2001e",
-     "age_days": 71,
+     "age_days": 75,
      "title": "2026.10.02."
-    },
-    {
-     "blog": "dbongpalb",
-     "age_days": 21,
-     "title": "마운자로 가격, 4주분 얼마? 처방 기준·용량별 실제 비교"
     },
     {
      "blog": "honey-rin",
@@ -3996,28 +3916,33 @@
      "title": "도쿄 일본 마운자로 성지 병원 처방받는 방법! 4군데 가격과 한국반입 기준 총정리"
     },
     {
-     "blog": "cilina80",
-     "age_days": 14,
-     "title": "마운자로 처방 거절당하고 시작한 28일 기록"
+     "blog": "dbongpalb",
+     "age_days": 21,
+     "title": "마운자로 가격, 4주분 얼마? 처방 기준·용량별 실제 비교"
     },
     {
-     "blog": "ktyuou",
-     "age_days": 7,
-     "title": "마운자로 처방받으려면 몇 kg이어야 할까? 키별 기준 체중 총정리"
+     "blog": "hotpotato1115",
+     "age_days": 0,
+     "title": "마운자로가 뭐길래 일본까지? 효과·처방 기준부터 일본행 이유와 꼭 알아둘 위험까지 5분 정리"
     },
     {
-     "blog": "rhks50",
-     "age_days": 1,
-     "title": "마운자로 처방 기준과 투약 시 주의해야 할 대표적 부작용 정리"
+     "blog": "happykidenybean",
+     "age_days": 0,
+     "title": "수면무호흡증과 마운자로 - 작용기전, 처방 기준, 실비 적용, 간호"
+    },
+    {
+     "blog": "wj88jyw1",
+     "age_days": 0,
+     "title": "부산마운자로, 누구나 맞아도 될까요? 처방 전 확인해야 할 기준"
     }
    ],
    "median_age_days": 28,
    "fresh_30d": 4,
    "my_rank": null,
-   "first_blog_y": 3155,
-   "shop_y": 723,
+   "first_blog_y": 3167,
+   "shop_y": null,
    "ad_y": null,
-   "shop_above_blog": true
+   "shop_above_blog": false
   },
   "글루코사민치매": {
    "checked_at": "2026-12-13T18:43:50.663Z",
@@ -4167,51 +4092,51 @@
    "shop_above_blog": true
   },
   "유한코엔자임Q10": {
-   "checked_at": "2026-12-05T18:45:09.974Z",
+   "checked_at": "2026-12-15T06:43:50.375Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "kklrig",
-     "age_days": 2,
-     "title": "유한양행 항산화 코엔자임 Q10 60캡슐 2개 31% 할인 48, 000원, 4개월분·440mg 소형 캡슐 "
+     "blog": "chaewon0317",
+     "age_days": 6,
+     "title": "코엔자임Q10 추천 제품 뉴트원 보령 유한메디카 함유량 비교"
     },
     {
-     "blog": "carely_",
+     "blog": "nanaedit",
      "age_days": 3,
-     "title": "유한양행 코엔자임Q10 코큐텐 60캡슐 추천, 누적 판매 50만 개·하루 한알"
+     "title": "유한양행 코엔자임 Q10 후기, 캡슐 크기와 목 넘김은 어떨까?"
     },
     {
      "blog": "cheon-diary",
-     "age_days": 21,
+     "age_days": 28,
      "title": "유한메디카 코엔자임Q10 엔 탑 8개월분 항산화 혈압 케어 후기"
     },
     {
-     "blog": "ssparupe",
-     "age_days": 14,
-     "title": "가격 27760원 유한메디카 코엔자임 Q10 엔 탑 높은 혈압 케어, 60캡슐, 4개"
-    },
-    {
      "blog": "qqppzx",
-     "age_days": 14,
+     "age_days": 21,
      "title": "건강 챙기기 귀찮아서 미루다 들인 유한메디카 코엔자임 Q10 엔 탑 후기"
     },
     {
      "blog": "todayhealth93",
-     "age_days": 14,
+     "age_days": 21,
      "title": "[건강기능식품 제대로 고르기] 코엔자임Q10, 항산화와 혈압 관리에 어떤 도움이 될까? 유한양행 코...."
     },
     {
-     "blog": "vision235723",
-     "age_days": 28,
-     "title": "유한양행 코엔자임Q10 100mg, 종류가 많아 고민될 때 살펴볼 한 병"
+     "blog": "jiniho1972",
+     "age_days": 14,
+     "title": "유한양행 코엔자임Q10 2년 섭취 후기｜100mg 함량·항산화·혈압 관리"
+    },
+    {
+     "blog": "carely_",
+     "age_days": 14,
+     "title": "유한양행 코엔자임Q10 코큐텐 60캡슐 추천, 누적 판매 50만 개·하루 한알"
     }
    ],
-   "median_age_days": 14,
+   "median_age_days": 21,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 7513,
+   "first_blog_y": 7172,
    "shop_y": 139,
-   "ad_y": 526,
+   "ad_y": 445,
    "shop_above_blog": true
   },
   "오로라글루타치온": {
@@ -6235,49 +6160,44 @@
    "shop_above_blog": true
   },
   "PQQ효능": {
-   "checked_at": "2026-12-04T18:45:17.461Z",
+   "checked_at": "2026-12-15T06:45:30.538Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "duzo328",
-     "age_days": 75,
+     "age_days": 86,
      "title": "2026.09.21."
     },
     {
+     "blog": "anarche69",
+     "age_days": 125,
+     "title": "2026.08.13."
+    },
+    {
+     "blog": "ksj2572",
+     "age_days": 156,
+     "title": "2026.07.13."
+    },
+    {
      "blog": "merry_log",
-     "age_days": 21,
+     "age_days": 28,
      "title": "포스파티딜세린 효능, 기억력 관리에 추천 성분 비교 및 정리"
     },
     {
+     "blog": "sylove-486",
+     "age_days": 1,
+     "title": "PQQ 영양제 효능과 부작용 하루 섭취량은? 미토콘드리아와 기억력 개선까지"
+    },
+    {
      "blog": "hanseul73",
-     "age_days": 37,
+     "age_days": 48,
      "title": "2026.10.29."
-    },
-    {
-     "blog": "nutriko-kr",
-     "age_days": 3,
-     "title": "기억력 영양제 PQQ, 여에스더·닥터린 두뇌엔 모두 하루 21mg — 1일 1,250~1,900원, 근거는 "
-    },
-    {
-     "blog": "ekrmfaksqh",
-     "age_days": 53,
-     "title": "2026.10.13."
-    },
-    {
-     "blog": "dajoenph",
-     "age_days": 5,
-     "title": "앨리스랩 두뇌엔 PQQ 프리미엄, 깜빡하는 순간이 신경 쓰인다면? 성분·섭취법 | 동암조은약국"
-    },
-    {
-     "blog": "jone-bio-nutrition",
-     "age_days": 14,
-     "title": "[장수과학 후보성분] ⑩ PQQ(피롤로퀴놀린퀴논), 새로운 미토콘드리아의 생성을 촉진할까?"
     }
    ],
-   "median_age_days": 37,
+   "median_age_days": 86,
    "fresh_30d": 2,
    "my_rank": null,
-   "first_blog_y": 2770,
+   "first_blog_y": 2220,
    "shop_y": null,
    "ad_y": null,
    "shop_above_blog": false
@@ -6554,36 +6474,36 @@
    "shop_above_blog": true
   },
   "유단백질추출물MBP": {
-   "checked_at": "2026-12-11T18:43:13.439Z",
+   "checked_at": "2026-12-15T06:44:03.758Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "dirmadl0945",
-     "age_days": 3,
+     "age_days": 6,
      "title": "단콘백질 복합추출물 콘드로이친과 유단백질 성분 알아보기"
     },
     {
      "blog": "365cu",
-     "age_days": 51,
+     "age_days": 55,
      "title": "2026.10.22."
     },
     {
      "blog": "sunlightyoung",
-     "age_days": 3,
+     "age_days": 6,
      "title": "관절엔 콘드로이친 1200, MBP와 함께 챙긴 이유 및 성분 배합"
     },
     {
      "blog": "jin_kezhang",
-     "age_days": 86,
+     "age_days": 90,
      "title": "2026.09.17."
     }
    ],
-   "median_age_days": 51,
+   "median_age_days": 55,
    "fresh_30d": 2,
    "my_rank": null,
-   "first_blog_y": 5241,
-   "shop_y": 1440,
-   "ad_y": 1740,
+   "first_blog_y": 5414,
+   "shop_y": 1518,
+   "ad_y": 1818,
    "shop_above_blog": true
   },
   "MBP효능": {
@@ -6860,51 +6780,51 @@
    "shop_above_blog": true
   },
   "매스틱추출물": {
-   "checked_at": "2026-11-27T06:42:47.479Z",
+   "checked_at": "2026-12-15T06:43:22.639Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "hohos87",
-     "age_days": 63,
+     "age_days": 81,
      "title": "2026.09.26."
     },
     {
-     "blog": "chj16819",
+     "blog": "joonoung",
      "age_days": 1,
-     "title": "매스틱 추출물 영양제 고를 때 매스틱검 차이와 섭취 기준"
+     "title": "매스틱검·감초추출물 효능과 차이, 위 건강 영양제 복용법과 부작용"
     },
     {
      "blog": "qplay85",
-     "age_days": 1,
+     "age_days": 21,
      "title": "이파니 <매스틱추출물>"
     },
     {
-     "blog": "glay5599",
-     "age_days": 14,
-     "title": "“헬리코박터 문구는 다른 원료 거라고?” 매스틱 추출물 문구 비교해 보니"
-    },
-    {
-     "blog": "chaos716",
-     "age_days": 14,
-     "title": "메스틱추출물 고를 때 꼭 볼 라벨 5가지"
+     "blog": "drdobiz",
+     "age_days": 57,
+     "title": "2026.10.20."
     },
     {
      "blog": "biopharmblog",
-     "age_days": 21,
-     "title": "매스틱추출물, 꾸준히 발라도 사람 기미에선 아직 확인된 적 없습니다"
+     "age_days": 35,
+     "title": "2026.11.11."
     },
     {
-     "blog": "goodsuda365",
-     "age_days": 1,
-     "title": "조금만 먹어도 속이 더부룩하다면? 중년 위 건강에 주목받는 매스틱의 정체"
+     "blog": "endorphin2_2",
+     "age_days": 14,
+     "title": "연말 모임 후 속쓰림·더부룩함... 위장약 대신 챙기는 '매스틱검' vs '스페인감초추출물' 완벽 비교"
+    },
+    {
+     "blog": "nutri-note",
+     "age_days": 14,
+     "title": "위 영양제, 매스틱만 있을까? 식약처 위 건강 원료 15건 정리"
     }
    ],
-   "median_age_days": 14,
-   "fresh_30d": 4,
-   "my_rank": 6,
-   "first_blog_y": 5946,
-   "shop_y": 1428,
-   "ad_y": 1773,
+   "median_age_days": 35,
+   "fresh_30d": 2,
+   "my_rank": 5,
+   "first_blog_y": 6572,
+   "shop_y": 1350,
+   "ad_y": 1692,
    "shop_above_blog": true
   },
   "매스틱앰플": {
@@ -7452,49 +7372,49 @@
    "shop_above_blog": true
   },
   "통풍초기증상": {
-   "checked_at": "2026-12-11T18:43:47.143Z",
+   "checked_at": "2026-12-15T06:44:57.792Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "bundang_jesaeng",
-     "age_days": 25,
+     "age_days": 29,
      "title": "통풍이면 고기·맥주 끊어야 할까요? 식단부터 통풍약에 대한 오해까지! 분당제생병원 2026.11.17."
     },
     {
      "blog": "kd_fam",
-     "age_days": 73,
+     "age_days": 77,
      "title": "갑자기 붓고 뜨거운 엄지발가락, 통풍 신호일까? 강동성심병원 공식블로그 2026.09.30."
     },
     {
      "blog": "khnmc06",
-     "age_days": 68,
+     "age_days": 72,
      "title": "\"갑자기 관절이 붓고 아프다면?\" 통풍일까, 류마티스일까? [관절류마티스내과 이소연 교수] 강동경희대학교병원"
     },
     {
      "blog": "mkhealthcorp",
-     "age_days": 155,
+     "age_days": 159,
      "title": "[스타★건강] \"통풍 때문에 위스키 선택\"…홍석천 말처럼 맥주 대신이면 괜찮을까 매경헬스 공식블로그 2026"
     },
     {
      "blog": "mkhealthcorp",
-     "age_days": 95,
+     "age_days": 99,
      "title": "“치맥 좋아하는데...”2030에게도 흔한 ‘통풍’ 매경헬스 공식블로그 2026.09.08."
     },
     {
-     "blog": "mkhealthcorp",
-     "age_days": 178,
-     "title": "'바람만 스쳐도 아프다'는 통풍, 젊은층도 예외 아니다 매경헬스 공식블로그 2026.06.17."
+     "blog": "khnmc06",
+     "age_days": 127,
+     "title": "바람만 스쳐도 아픈 ‘통풍’, 무알코올 맥주는 괜찮을까?｜통풍 증상｜통풍 원인｜통풍 음식 강동경희대학교병원 "
     },
     {
-     "blog": "khnmc06",
-     "age_days": 123,
-     "title": "바람만 스쳐도 아픈 ‘통풍’, 무알코올 맥주는 괜찮을까?｜통풍 증상｜통풍 원인｜통풍 음식 강동경희대학교병원 "
+     "blog": "mkhealthcorp",
+     "age_days": 182,
+     "title": "'바람만 스쳐도 아프다'는 통풍, 젊은층도 예외 아니다 매경헬스 공식블로그 2026.06.17."
     }
    ],
-   "median_age_days": 73,
+   "median_age_days": 77,
    "fresh_30d": 1,
    "my_rank": null,
-   "first_blog_y": 1835,
+   "first_blog_y": 1731,
    "shop_y": null,
    "ad_y": null,
    "shop_above_blog": false
@@ -8770,12 +8690,22 @@
    "shop_above_blog": false
   },
   "여주맛집": {
-   "checked_at": "2026-12-11T18:45:06.883Z",
+   "checked_at": "2026-12-15T06:42:41.888Z",
    "status": 200,
    "blog_top": [
     {
+     "blog": "bymin0418",
+     "age_days": null,
+     "title": "생활의 달인 성흥분식, 칼국수와 쫄면 중 뭘 시킬까"
+    },
+    {
+     "blog": "love-cafe",
+     "age_days": null,
+     "title": "맵기 표시 없어도 매콤한 여주 미낙 파스타와 리조또"
+    },
+    {
      "blog": "yeojuhangul",
-     "age_days": 3,
+     "age_days": 6,
      "title": "세월이 흘러도 다시 찾는 진짜 손맛! 여주 맛집 추천 '창동 먹자골’"
     },
     {
@@ -8787,7 +8717,7 @@
    "median_age_days": 28,
    "fresh_30d": 2,
    "my_rank": null,
-   "first_blog_y": 7322,
+   "first_blog_y": 5159,
    "shop_y": null,
    "ad_y": 532,
    "shop_above_blog": false
@@ -9552,51 +9482,51 @@
    "shop_above_blog": true
   },
   "홍삼스틱": {
-   "checked_at": "2026-11-30T06:44:37.066Z",
+   "checked_at": "2026-12-15T06:43:02.236Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "k-dodo-",
-     "age_days": 5,
+     "age_days": 21,
      "title": "홍삼스틱 추천 진생가 홍삼진액 진세노사이드 23mg 원료까지 꼼꼼하게"
     },
     {
+     "blog": "duzo328",
+     "age_days": 14,
+     "title": "홍삼, 일상에서 간편하게 챙기는 홍삼 스틱 제품 선택 후기"
+    },
+    {
      "blog": "24-08-30",
-     "age_days": 6,
+     "age_days": 21,
      "title": "피로회복 영양제 추천 진생가 홍삼스틱 진세노사이드 23mg 여행 필수템"
     },
     {
-     "blog": "ssun3535",
-     "age_days": 5,
-     "title": "홍삼 스틱 물 필요없는 분말 위해 글로우샷 상큼한맛"
-    },
-    {
      "blog": "b3game",
-     "age_days": 4,
+     "age_days": 21,
      "title": "홍삼스틱 추천 이유와 선택 기준까지, 발효 홍삼진액 50포 선물세트"
     },
     {
-     "blog": "llszllnu012",
-     "age_days": 21,
-     "title": "환절기 건강 관리 홍삼스틱 추천 이유 및 홍삼 섭취 솔직 후기"
+     "blog": "seaawd",
+     "age_days": 0,
+     "title": "연말 홍삼 선물로 비교한 순수식품과 풍년보감 홍삼스틱"
     },
     {
-     "blog": "info_community",
+     "blog": "djacjdtnqlek",
      "age_days": 0,
-     "title": "한 포씩 챙겨 보니.. 약 먹는 부모님 정관장홍삼진고데일리스틱"
+     "title": "홍삼스틱 추천, 한의사약사설계 킹스모닝 부모님선물로 살펴본 홍삼선물세트"
     },
     {
-     "blog": "thumbsupkorea",
+     "blog": "gfwusq74513_py",
      "age_days": 0,
-     "title": "석류즙 추천 | 홍삼스틱 석류스틱 정원삼 홍삼석류스틱 밸런스 10g 30포 엄지척 스토어"
+     "title": "순수식품 홍삼정진액 에브리데이 365 스틱 내돈내산 한 달 이상 먹어본 솔직한 후기"
     }
    ],
-   "median_age_days": 5,
+   "median_age_days": 21,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 7742,
+   "first_blog_y": 9151,
    "shop_y": 139,
-   "ad_y": 506,
+   "ad_y": 548,
    "shop_above_blog": true
   },
   "그린아세로라": {
@@ -9954,41 +9884,41 @@
    "shop_above_blog": true
   },
   "알레그라제주": {
-   "checked_at": "2026-12-05T18:45:03.212Z",
+   "checked_at": "2026-12-15T06:43:43.504Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "halosoy",
-     "age_days": 83,
-     "title": "2026.09.14."
-    },
-    {
      "blog": "725_jkss",
-     "age_days": 40,
+     "age_days": 50,
      "title": "2026.10.27."
     },
     {
      "blog": "zaezaelog_",
-     "age_days": 117,
+     "age_days": 127,
      "title": "2026.08.11."
     },
     {
+     "blog": "gaeule_e",
+     "age_days": 304,
+     "title": "2026.02.15."
+    },
+    {
      "blog": "mejusa",
-     "age_days": 280,
+     "age_days": 290,
      "title": "2026.03.01."
     },
     {
-     "blog": "gaeule_e",
-     "age_days": 294,
-     "title": "2026.02.15."
+     "blog": "k___j_s_",
+     "age_days": 275,
+     "title": "2026.03.16."
     }
    ],
-   "median_age_days": 117,
+   "median_age_days": 275,
    "fresh_30d": 0,
    "my_rank": null,
-   "first_blog_y": 5099,
+   "first_blog_y": 5508,
    "shop_y": null,
-   "ad_y": 2634,
+   "ad_y": 1979,
    "shop_above_blog": false
   },
   "콤비타마누카꿀": {
@@ -10540,46 +10470,41 @@
    "shop_above_blog": true
   },
   "비염삼백초": {
-   "checked_at": "2026-12-04T06:42:22.301Z",
+   "checked_at": "2026-12-15T06:45:04.531Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "jangsoras2j",
-     "age_days": 28,
-     "title": "삼백초 효능 비염, 당뇨 부작용 없는 섭취법"
-    },
-    {
-     "blog": "dlwjdwn1101",
-     "age_days": 28,
-     "title": "비염에 좋은 영양제 LHF618 삼백초추출물 섭취량 주의사항 정리"
+     "age_days": 35,
+     "title": "2026.11.11."
     },
     {
      "blog": "sjch481",
-     "age_days": 59,
+     "age_days": 70,
      "title": "2026.10.07."
     },
     {
-     "blog": "sorak123",
-     "age_days": 21,
-     "title": "삼백초 효능, 코 건강에 도움 될까? 차와 추출물의 차이"
+     "blog": "dlwjdwn1101",
+     "age_days": 40,
+     "title": "2026.11.06."
     },
     {
-     "blog": "mormaned",
-     "age_days": 1,
-     "title": "비염 삼백초 영양제 재채기는 LHF618 4주 시험에서 줄었을까?"
+     "blog": "ifdream01",
+     "age_days": 47,
+     "title": "2026.10.30."
     },
     {
-     "blog": "whathappylife",
-     "age_days": 21,
-     "title": "비염 삼백초 효능 LHF618 효과 부작용 줄이는 섭취법"
+     "blog": "sony4602",
+     "age_days": 3,
+     "title": "삼백초 추출물 LHF618의 과학적 효능은? 알레르기 비염과 면역과민반응을 개선하는 식물성 기능성 ...."
     }
    ],
-   "median_age_days": 28,
-   "fresh_30d": 4,
+   "median_age_days": 40,
+   "fresh_30d": 1,
    "my_rank": null,
-   "first_blog_y": 5679,
-   "shop_y": 1781,
-   "ad_y": 2186,
+   "first_blog_y": 5811,
+   "shop_y": 1709,
+   "ad_y": 2134,
    "shop_above_blog": true
   },
   "흑염소효능": {
@@ -10851,23 +10776,13 @@
    "shop_above_blog": true
   },
   "포사인콘드로이친1200MBP": {
-   "checked_at": "2026-12-11T06:43:07.431Z",
+   "checked_at": "2026-12-15T06:42:48.619Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "goldenlive_",
-     "age_days": 1,
-     "title": "포사인 콘드로이친 효능 | MBP 우슬 차이 부작용 먹는법 추천 선택 기준"
-    },
-    {
-     "blog": "resplandent",
      "age_days": 5,
-     "title": "포사인 콘드로이친 1200 | 효능부터 MBP 우슬 복합 원료까지 알아본 이유"
-    },
-    {
-     "blog": "pudition_official",
-     "age_days": 4,
-     "title": "우슬 콘드로이친 1200 효능 | 포사인 MBP 뜻과 원료별 차이 알아보기"
+     "title": "포사인 콘드로이친 효능 | MBP 우슬 차이 부작용 먹는법 추천 선택 기준"
     },
     {
      "blog": "llszllnu012",
@@ -10875,15 +10790,25 @@
      "title": "포사인 콘드로이친 선택 기준 콘드로이친 주요 연골 차이 비교 후기"
     },
     {
+     "blog": "resplandent",
+     "age_days": 14,
+     "title": "포사인 콘드로이친 1200 | 효능부터 MBP 우슬 복합 원료까지 알아본 이유"
+    },
+    {
      "blog": "jgagaw",
-     "age_days": 137,
+     "age_days": 141,
      "title": "2026.07.28."
+    },
+    {
+     "blog": "voorrrrr",
+     "age_days": 153,
+     "title": "2026.07.16."
     }
    ],
-   "median_age_days": 5,
-   "fresh_30d": 4,
+   "median_age_days": 21,
+   "fresh_30d": 3,
    "my_rank": null,
-   "first_blog_y": 5674,
+   "first_blog_y": 5871,
    "shop_y": 139,
    "ad_y": 568,
    "shop_above_blog": true
@@ -11756,23 +11681,23 @@
    "shop_above_blog": true
   },
   "빌베리원액": {
-   "checked_at": "2026-12-11T18:43:33.751Z",
+   "checked_at": "2026-12-15T06:44:31.013Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "80milk",
-     "age_days": 64,
+     "age_days": 68,
      "title": "2026.10.09."
     },
     {
-     "blog": "kuk8989",
-     "age_days": 4,
-     "title": "빌베리착즙 파는곳 어디가 좋을까? 유기농 야생 빌베리즙 100% 효능부터 먹는법까지"
+     "blog": "haemandalman",
+     "age_days": 0,
+     "title": "로버츠베리에 야생 빌베리 블루베리주스 요거트 토핑"
     },
     {
-     "blog": "asd7565",
-     "age_days": 2,
-     "title": "빌베리 원액 뭐가 다를까? 베리라벨 14병 후기"
+     "blog": "kuk8989",
+     "age_days": 7,
+     "title": "빌베리착즙 파는곳 어디가 좋을까? 유기농 야생 빌베리즙 100% 효능부터 먹는법까지"
     },
     {
      "blog": "haebonlog_26",
@@ -11780,9 +11705,9 @@
      "title": "로버츠베리에 빌베리 3L 탄산수 먹는법 원재료 솔직 후기 (29자)"
     },
     {
-     "blog": "kevinbest_",
-     "age_days": 28,
-     "title": "로버츠 베리에 야생 빌베리 3L 디스펜서 한 달 마셔본 솔직한 후기"
+     "blog": "yerioh3678",
+     "age_days": 21,
+     "title": "베리라벨 야생빌베리 원액 유기농 NFC 착즙주스 14병 후기"
     },
     {
      "blog": "flower_cocob",
@@ -11790,17 +11715,17 @@
      "title": "[내돈내산] 로버츠 야생빌베리 3L 대용량 솔직 후기"
     },
     {
-     "blog": "soso9933_",
-     "age_days": 14,
-     "title": "아프면 돈이 소용있나 16만원대인데 매달 쟁여먹는 로버츠 베리 4170 야생 빌베리 3 갱년기 여성 눈..."
+     "blog": "journal-ko",
+     "age_days": 21,
+     "title": "에이치엘사이언스 유기농 빌베리 주스 100 실사용 챙겨먹는 이유"
     }
    ],
-   "median_age_days": 28,
+   "median_age_days": 21,
    "fresh_30d": 4,
    "my_rank": null,
-   "first_blog_y": 7473,
-   "shop_y": 1679,
-   "ad_y": 2044,
+   "first_blog_y": 7293,
+   "shop_y": 1613,
+   "ad_y": 1978,
    "shop_above_blog": true
   },
   "먹는콜라겐": {
@@ -12158,34 +12083,39 @@
    "shop_above_blog": false
   },
   "락토부스터낙산균": {
-   "checked_at": "2026-12-03T18:44:25.669Z",
+   "checked_at": "2026-12-15T06:44:10.537Z",
    "status": 200,
    "blog_top": [
     {
+     "blog": "ek_eee",
+     "age_days": 14,
+     "title": "장이 불편하다면 락토부스터 멀티 낙산균, OPEN!"
+    },
+    {
      "blog": "dmswjddk48",
-     "age_days": 42,
+     "age_days": 54,
      "title": "2026.10.23."
     },
     {
      "blog": "ek_eee",
-     "age_days": 78,
-     "title": "2026.09.17."
-    },
-    {
-     "blog": "ek_eee",
-     "age_days": 75,
+     "age_days": 87,
      "title": "2026.09.20."
     },
     {
      "blog": "cpygene",
-     "age_days": 334,
+     "age_days": 346,
      "title": "2026.01.04."
+    },
+    {
+     "blog": "jhmin2102",
+     "age_days": 342,
+     "title": "2026.01.08."
     }
    ],
-   "median_age_days": 78,
-   "fresh_30d": 0,
+   "median_age_days": 87,
+   "fresh_30d": 1,
    "my_rank": null,
-   "first_blog_y": 3440,
+   "first_blog_y": 3037,
    "shop_y": 139,
    "ad_y": 358,
    "shop_above_blog": true
@@ -13690,51 +13620,51 @@
    "shop_above_blog": false
   },
   "야생빌베리": {
-   "checked_at": "2026-12-11T06:44:14.461Z",
+   "checked_at": "2026-12-15T06:43:15.860Z",
    "status": 200,
    "blog_top": [
+    {
+     "blog": "haemandalman",
+     "age_days": 0,
+     "title": "로버츠베리에 야생 빌베리 블루베리주스 요거트 토핑"
+    },
+    {
+     "blog": "loveme90000",
+     "age_days": 1,
+     "title": "핀란드 로버츠베리에 야생 빌베리&자두 착즙주스 간편하게 매일 챙겨요"
+    },
+    {
+     "blog": "jkr8592",
+     "age_days": 1,
+     "title": "착즙 주스 추천 로버츠베리에 야생 빌베리&자두 후기"
+    },
+    {
+     "blog": "chemin_j",
+     "age_days": 1,
+     "title": "로버츠베리에 야생 빌베리 100ml , 착즙쥬스 음료선물세트"
+    },
     {
      "blog": "ksmiksmi",
      "age_days": 28,
      "title": "야생빌베리 왜 주목받을까? 블루베리와의 차이와 섭취 후기"
     },
     {
-     "blog": "ddoni_mom",
-     "age_days": 14,
-     "title": "야생빌베리 효능과 먹는 방법, 블루베리와 다른 점 비교"
-    },
-    {
-     "blog": "goreun_life_",
+     "blog": "tjwlstjsgh",
      "age_days": 0,
-     "title": "\"블루베리랑 달라요\".. 야생 빌베리 효능, 안토시아닌 함량"
+     "title": "로버츠베리에 야생 빌베리&자두 100ml 후기, 핀란드 빌베리 베리음료 직접 마셔봤어요"
     },
     {
-     "blog": "kuk8989",
-     "age_days": 3,
-     "title": "빌베리착즙 파는곳 어디가 좋을까? 유기농 야생 빌베리즙 100% 효능부터 먹는법까지"
-    },
-    {
-     "blog": "o_dream_",
-     "age_days": 2,
-     "title": "로버츠 베리에 야생 빌베리 3L, 핀란드 야생 베리의 풍부한 맛"
-    },
-    {
-     "blog": "songah9102",
-     "age_days": 7,
-     "title": "하루 커피 한 잔 줄이고 갈아탄 항산화 루틴 ☕ 로버츠베리에 야생 빌베리주스 맛과 먹는 법"
-    },
-    {
-     "blog": "sikmokilsang",
-     "age_days": 3,
-     "title": "블루베리인 줄 알았는데 아니라고? 빌베리의 정체 및 효능"
+     "blog": "dkey_golf",
+     "age_days": 1,
+     "title": "로버츠리에 빌베리&자두 후기 ｜일반 블루베리와 다른 핀란드 야생 빌베리"
     }
    ],
-   "median_age_days": 3,
+   "median_age_days": 1,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 7375,
-   "shop_y": 1551,
-   "ad_y": 1996,
+   "first_blog_y": 6897,
+   "shop_y": 1575,
+   "ad_y": 2042,
    "shop_above_blog": true
   },
   "뉴질랜드프로폴리스": {
@@ -15608,188 +15538,6 @@
    "first_blog_y": 7185,
    "shop_y": 2830,
    "ad_y": 3195,
-   "shop_above_blog": true
-  },
-  "종로마운자로": {
-   "checked_at": "2026-11-15T06:43:21.453Z",
-   "status": 200,
-   "blog_top": [
-    {
-     "blog": "uos3778",
-     "age_days": 28,
-     "title": "(내돈내산) 마운자로 2.5mg 2주차 후기, 종로 마운자로 가격, 체중변화까지"
-    },
-    {
-     "blog": "rkvlfemsla",
-     "age_days": 0,
-     "title": "종로 마운자로 최저가 찾다가 온유약국 다녀온 후기, 페이스페이 10% 적립 꿀팁"
-    },
-    {
-     "blog": "hbs2002i",
-     "age_days": 0,
-     "title": "서울 마운자로 성지 어디길래? 아는 사람만 챙기는 약값 절약 꿀조합"
-    },
-    {
-     "blog": "yic1005",
-     "age_days": 0,
-     "title": "종로 마운자로 2.5mg 가격을 보다가 일본 반입 소식에 생각이 많아졌다"
-    },
-    {
-     "blog": "jjoea0102",
-     "age_days": 2,
-     "title": "예신준비: 다이어트(마운자로+종로 성지)"
-    },
-    {
-     "blog": "jjo134",
-     "age_days": 1,
-     "title": "종로 위고비 마운자로 성지 추천 (BMI 측정x 질문 x)"
-    },
-    {
-     "blog": "walkinginthewinter",
-     "age_days": 1,
-     "title": "종로마운자로약국 가격비교 최저가, 온누리상품권"
-    }
-   ],
-   "median_age_days": 0,
-   "fresh_30d": 5,
-   "my_rank": null,
-   "first_blog_y": 5609,
-   "shop_y": null,
-   "ad_y": 3057,
-   "shop_above_blog": false
-  },
-  "닥터파이토코엔삼백초": {
-   "checked_at": "2026-11-15T06:43:28.084Z",
-   "status": 200,
-   "blog_top": [
-    {
-     "blog": "happyrainbow2018",
-     "age_days": 1,
-     "title": "코엔삼백초 효능과 성분, 삼백초추출물의 핵심 기능 알아보기"
-    },
-    {
-     "blog": "mood27_",
-     "age_days": 3,
-     "title": "닥터파이토 파이토블락 코엔 삼백초 추출물 한 달 리얼 후기"
-    },
-    {
-     "blog": "review-chaewo",
-     "age_days": 5,
-     "title": "환절기마다 고생하는 코를 위해 직접 챙겨본 닥터파이토 파이토블락 코엔"
-    },
-    {
-     "blog": "kikifox80",
-     "age_days": 4,
-     "title": "::닥터파이토 코엔 삼백초:: 환절기 콧물 코막힘 재채기 코 면역 케어 추천"
-    },
-    {
-     "blog": "dbsjdjdhdhd",
-     "age_days": 5,
-     "title": "삼백초추출물 LHF618 성분 차이점은? 고형분 함량부터 전성분까지!"
-    },
-    {
-     "blog": "moons6152",
-     "age_days": 4,
-     "title": "닥터파이토 파이토블락 코엔 삼백초 60정 4개 직접 챙겨본 한 달 리얼 후기"
-    },
-    {
-     "blog": "naeillee",
-     "age_days": 21,
-     "title": "비염 심한 남편 챙기다 알게 된 삼백초추출물 LHF618, 4개월 꾸준히 먹여본 솔직 후기"
-    }
-   ],
-   "median_age_days": 4,
-   "fresh_30d": 5,
-   "my_rank": null,
-   "first_blog_y": 5735,
-   "shop_y": 1711,
-   "ad_y": 2088,
-   "shop_above_blog": true
-  },
-  "왕의맥문동진액": {
-   "checked_at": "2026-11-15T06:44:29.921Z",
-   "status": 200,
-   "blog_top": [
-    {
-     "blog": "vitamin1150",
-     "age_days": 21,
-     "title": "맥문동진액 볶아서 진한 네이처드림으로 챙겨드셔보세요"
-    },
-    {
-     "blog": "hong_story-",
-     "age_days": 2,
-     "title": "왕의 숨결을 살린 '불사초'? 조선 왕실이 아낀 맥문동의 비밀"
-    },
-    {
-     "blog": "kuk8989",
-     "age_days": 14,
-     "title": "맥문동 진액 파는곳 볶은 맥문동 진액 골드로 간편하게 챙겨보세요 볶은맥문동진액 효능"
-    },
-    {
-     "blog": "lkh0618",
-     "age_days": 78,
-     "title": "2026.08.30."
-    },
-    {
-     "blog": "flomin2015",
-     "age_days": 21,
-     "title": "네이처드림 세번 볶아 더 풍미 깊고 맛있는 맥문동진액"
-    }
-   ],
-   "median_age_days": 21,
-   "fresh_30d": 4,
-   "my_rank": null,
-   "first_blog_y": 5872,
-   "shop_y": 139,
-   "ad_y": 558,
-   "shop_above_blog": true
-  },
-  "콜라겐마스크팩": {
-   "checked_at": "2026-11-15T06:45:03.843Z",
-   "status": 200,
-   "blog_top": [
-    {
-     "blog": "chlthddl1006",
-     "age_days": 6,
-     "title": "빈느 콜라겐 마스크 피부 밀착케어 촉촉한 마스크팩 추천"
-    },
-    {
-     "blog": "ssapt406",
-     "age_days": 5,
-     "title": "콜라겐 마스크팩 추천 빈느 바이오 딥퍼밍 마스크 중년 피부 고민 홈케어템"
-    },
-    {
-     "blog": "hwanhee-nding",
-     "age_days": 6,
-     "title": "빈느 콜라겐 마스크팩 솔직 후기, 30대 홈케어 추천템"
-    },
-    {
-     "blog": "laha1013",
-     "age_days": 6,
-     "title": "빈느 마스크팩 건성피부 콜라겐마스크팩 추천"
-    },
-    {
-     "blog": "youonecouple",
-     "age_days": 6,
-     "title": "건조 예민피부 빈느 콜라겐 마스크 팩 솔직 후기"
-    },
-    {
-     "blog": "kounbk7896",
-     "age_days": 0,
-     "title": "자고 나면 투명해지는 , 더마픽스 콜라겐팩 리얼콜라겐 마스크팩 추천 후기"
-    },
-    {
-     "blog": "pigworld00",
-     "age_days": 7,
-     "title": "빈느 바이오 딥 콜라겐 마스크팩, 촉촉한 수분광과 탄력 케어를 위한 하이드로겔마스크팩 후기"
-    }
-   ],
-   "median_age_days": 6,
-   "fresh_30d": 5,
-   "my_rank": null,
-   "first_blog_y": 7013,
-   "shop_y": 1570,
-   "ad_y": 1977,
    "shop_above_blog": true
   },
   "비오틴10000": {
@@ -18563,51 +18311,51 @@
    "shop_above_blog": true
   },
   "하스카프베리가격": {
-   "checked_at": "2026-11-28T18:44:06.795Z",
+   "checked_at": "2026-12-15T06:43:29.449Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "newha_world",
-     "age_days": 28,
-     "title": "하스카프베리 100%착즙주스 유기농 베리풀 물마시기챌린지"
-    },
-    {
-     "blog": "nowbass3",
+     "blog": "ksj2572",
      "age_days": 1,
-     "title": "하스카프베리, 처음 고를 때 무엇부터 확인하면 될까요?"
+     "title": "하스카프베리 효능, 유기농으로 안토시아닌 챙겨요"
     },
     {
-     "blog": "uufqxe90",
-     "age_days": 1,
-     "title": "위바이옴 하스카프베리 7포 직접 써본 솔직 사용기"
+     "blog": "skye1227",
+     "age_days": 6,
+     "title": "하스카프베리즙 추천, 1포에 약 150알 담긴 100% 착즙 후기"
     },
     {
-     "blog": "xm26blpalemak",
-     "age_days": 1,
-     "title": "위바이옴 하스카프베리 NFC 7포 직접 써본 솔직 후기"
+     "blog": "cosmeticreviewer",
+     "age_days": 2,
+     "title": "이정현 하스카프베리 분말 VS 즙 가격 비교 2탄 ! 추천 TOP4 총정리,이정현이 매일먹는 그분말? 편스."
     },
     {
-     "blog": "ojs590",
-     "age_days": 4,
-     "title": "하스카프베리, 냉동과 품절이면 남는 3가지는?"
+     "blog": "daily_economy-365",
+     "age_days": null,
+     "title": "하스카프베리 묘목 가격과 판매처, 한 그루만 사면 안 되는 이유"
     },
     {
-     "blog": "tysy2005",
-     "age_days": 21,
-     "title": "야생 하스카프베리 후기 | 뉴밋 착즙 스틱 맛·가격·먹는 법·장단점 정리"
+     "blog": "qlrepdlxj929",
+     "age_days": 2,
+     "title": "하스카프베리분말 100% 제품을 고를 때 확인해야 할 원료와 제조 방법"
     },
     {
      "blog": "qqnes2",
      "age_days": 14,
-     "title": "하스카프베리 묘목, 가격보다 중요한 건 따로 있다? 처음 키우기 전 꼭 확인하세요"
+     "title": "“한 그루에 15,000원부터 25,000원까지…” 하스카프베리 묘목 가격, 몇 년생을 사는 것이 좋을까?"
+    },
+    {
+     "blog": "marble-river",
+     "age_days": 14,
+     "title": "하스카프 베리 묘목 가격과 판매처, 수분수 품종까지 알아볼게요"
     }
    ],
-   "median_age_days": 1,
-   "fresh_30d": 5,
+   "median_age_days": 2,
+   "fresh_30d": 4,
    "my_rank": null,
-   "first_blog_y": 6296,
-   "shop_y": 1731,
-   "ad_y": 2156,
+   "first_blog_y": 5976,
+   "shop_y": 1623,
+   "ad_y": 1903,
    "shop_above_blog": true
   },
   "푸룬건자두": {
@@ -19483,41 +19231,51 @@
    "shop_above_blog": true
   },
   "광주마운자로": {
-   "checked_at": "2026-12-11T18:42:52.936Z",
+   "checked_at": "2026-12-15T06:42:14.146Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "byeoldaal",
-     "age_days": 1,
-     "title": "광주 마운자로 무료 지급한다고? 위고비까지 지원 대상·신청 조건 총정리"
+     "blog": "tim0510",
+     "age_days": 3,
+     "title": "광주 마운자로·위고비, 정말 공짜로 맞는다고? 5년 최대 2,838억 원…지원 대상·신청방법 총정리"
     },
     {
-     "blog": "miraclefitness",
-     "age_days": 1,
-     "title": "마운자로, 피할 이유가 없는 선택지, 탄력과 기초대사량은 PT로 채우세요 / 미라클 피트니스 / 광...."
+     "blog": "wsx756",
+     "age_days": 2,
+     "title": "광주 마운자로·위고비 무상지원 추진, 비싼 비만치료제 무료로 받을 수 있을까?"
     },
     {
-     "blog": "seoa125",
-     "age_days": null,
-     "title": "전직간호사의 마운자로 2.5mg 내돈내산 후기｜광주 광산구 처방부터 주사 꿀팁까지"
+     "blog": "kjn811",
+     "age_days": 3,
+     "title": "\"광주 마운자로 무료 지급한다\" 세금으로 전액 지원해 준다는데"
     },
     {
-     "blog": "gkfltnqkqh",
-     "age_days": 1,
-     "title": "마운자로 다이어트 2.5ml 8펜 (51일~58일)"
+     "blog": "roartiger",
+     "age_days": 0,
+     "title": "\"수백만원짜리 마운자로를 세금으로?\" 광주 비만치료제 지원 추진, 누가 받을 수 있나"
     },
     {
-     "blog": "seoa125",
-     "age_days": null,
-     "title": "광주 마운자로 성지 찾는다면? 처방부터 약국 가격까지 내돈내산 후기"
+     "blog": "jabinfo",
+     "age_days": 0,
+     "title": "\"마운자로를 세금으로 대준다고?\" 전남광주 비만약 지원 조례 대상과 진행 상황"
+    },
+    {
+     "blog": "dhdmswlwkd",
+     "age_days": 0,
+     "title": "전남광주,세금 2,838억으로 위고비 지원? 화제의 지자체 조례 정리"
+    },
+    {
+     "blog": "dkrt",
+     "age_days": 0,
+     "title": "위고비·마운자로 약값 지원 조례, 전남광주 첫 발의"
     }
    ],
-   "median_age_days": 1,
-   "fresh_30d": 3,
+   "median_age_days": 2,
+   "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 5468,
+   "first_blog_y": 1465,
    "shop_y": null,
-   "ad_y": 2972,
+   "ad_y": 4087,
    "shop_above_blog": false
   },
   "신생아유산균": {
@@ -20388,51 +20146,51 @@
    "shop_above_blog": true
   },
   "DEM영양제": {
-   "checked_at": "2026-12-11T18:42:19.363Z",
+   "checked_at": "2026-12-15T06:42:27.836Z",
    "status": 200,
    "blog_top": [
-    {
-     "blog": "ksj2572",
-     "age_days": 1,
-     "title": "콘드로이친1200 연골영양제 추천, 원료까지 따져본 이유"
-    },
     {
      "blog": "3jeong",
      "age_days": 28,
      "title": "콘드로이친1200 효능 찾다가 관절건강 위해 고른 DEM 연골 영양제 후기"
     },
     {
+     "blog": "llszllnu012",
+     "age_days": 28,
+     "title": "연골영양제, 콘드로이친만 있을까? 관절 관련 주요 성분 차이"
+    },
+    {
+     "blog": "ksj2572",
+     "age_days": 4,
+     "title": "콘드로이친1200 연골영양제 추천, 원료까지 따져본 이유"
+    },
+    {
      "blog": "zzzbina",
-     "age_days": 6,
+     "age_days": 14,
      "title": "관절영양제 고르기 전 생각할 연골 구조"
     },
     {
-     "blog": "dahea3455",
-     "age_days": 4,
-     "title": "무릎 관절영양제 추천, 원료 비교와 제품 고르는 방법"
+     "blog": "yoyoyoya_",
+     "age_days": 28,
+     "title": "관절 영양제 성분, 콘드로이친과 DEM 어떤 차이가 있을까?"
     },
     {
      "blog": "goodjoyful",
-     "age_days": 14,
+     "age_days": 21,
      "title": "관절영양제 걷는 동안 연골에서 일어나는 일과 DEM"
     },
     {
-     "blog": "ssm050608",
-     "age_days": 1,
-     "title": "#DEM구입처 ☆계단 오르내릴 때 무릎이 뻐근하다면? ★요즘 뜨는 #난각막 관절 영양제! #뉴트리코어...."
-    },
-    {
-     "blog": "minamjomgbin",
-     "age_days": 1,
-     "title": "#DEM구입처 #DEM영양제 ☆무릎 삐걱거림부터 계단 오르내릴 때 묵직함까지 느끼신다면? #뉴트리코어...."
+     "blog": "whwjdls872",
+     "age_days": 0,
+     "title": "dem영양제 효능 부작용 선택법 총정리"
     }
    ],
-   "median_age_days": 6,
+   "median_age_days": 28,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 6548,
+   "first_blog_y": 7340,
    "shop_y": 139,
-   "ad_y": 526,
+   "ad_y": 548,
    "shop_above_blog": true
   },
   "마가목흑염소진액": {
@@ -20752,51 +20510,51 @@
    "shop_above_blog": true
   },
   "오니스트콜라겐": {
-   "checked_at": "2026-12-03T06:44:42.919Z",
+   "checked_at": "2026-12-15T06:42:34.907Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "qmfosej",
-     "age_days": 3,
-     "title": "올리브영에서 상까지 받은 이유가 있네... 올영세일 추천템 오니스트 콜라겐 후기"
-    },
-    {
-     "blog": "kiddy28",
-     "age_days": 5,
-     "title": "올영세일 올리브베러 추천템 마시는 콜라겐 오니스트 먹는법 3가지 후기"
-    },
-    {
      "blog": "wkfka88",
-     "age_days": 4,
+     "age_days": 21,
      "title": "올영세일 올리브베러 추천템 올리브영 먹는콜라겐 마시는 오니스트 할인 소식"
     },
     {
+     "blog": "kiddy28",
+     "age_days": 21,
+     "title": "올영세일 올리브베러 추천템 마시는 콜라겐 오니스트 먹는법 3가지 후기"
+    },
+    {
      "blog": "yangllll",
-     "age_days": 7,
+     "age_days": 21,
      "title": "오니스트 트리플콜라겐 오렌지 올영 어워즈 수상 기념 14+4포 출시"
     },
     {
-     "blog": "ghh8284",
-     "age_days": 2,
-     "title": "올영세일 추천템 오니스트 트리플콜라겐 오렌지 어워즈 건강식품 선정!"
+     "blog": "wintervivid25",
+     "age_days": 4,
+     "title": "오니스트 트리플콜라겐 오렌지 | 올리브영 액상형 콜라겐 추천 | 12/12 올리브영 오늘의 특가 | 액상.."
     },
     {
-     "blog": "eunioni",
-     "age_days": 6,
-     "title": "올리브영 추천템으로 쟁이는 올영 콜라겐! 내돈내산 찐 애정템 오니스트 트리플 콜라겐 오렌지 후...."
+     "blog": "charm_goin",
+     "age_days": 21,
+     "title": "올영 콜라겐 추천, 오니스트 트리플콜라겐 오렌지 올리브영 어워즈 한정 기획 후기!!/ 오니스트에 ...."
     },
     {
-     "blog": "gus5794",
-     "age_days": 3,
-     "title": "아줌마가 숨겨놓고 아껴먹는 오니스트 트리플 콜라겐"
+     "blog": "son2306",
+     "age_days": 21,
+     "title": "자기관리에 미친 30대 직장인 여성의 올리브배러 추천템 올영 콜라겐 1등 오니스트 트리플콜라겐 ...."
+    },
+    {
+     "blog": "yang063",
+     "age_days": 21,
+     "title": "12월 올영세일 추천템, 올영 콜라겐 추천 오니스트 트리플콜라겐 1년반 섭취 후기"
     }
    ],
-   "median_age_days": 4,
+   "median_age_days": 21,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 8879,
-   "shop_y": 2532,
-   "ad_y": 2854,
+   "first_blog_y": 8870,
+   "shop_y": 2460,
+   "ad_y": 2782,
    "shop_above_blog": true
   },
   "울릉도마가목효능가격": {
@@ -20848,18 +20606,13 @@
    "shop_above_blog": false
   },
   "GNC밀크씨슬": {
-   "checked_at": "2026-12-11T06:44:54.503Z",
+   "checked_at": "2026-12-15T06:43:36.392Z",
    "status": 200,
    "blog_top": [
     {
      "blog": "noeullog8416",
-     "age_days": 4,
-     "title": "GNC밀크씨슬 챙겨 본 뒤 드는 생각"
-    },
-    {
-     "blog": "vqlqp46458",
      "age_days": 14,
-     "title": "GNC밀크씨슬 챙기면서 한 고민"
+     "title": "GNC밀크씨슬 챙겨 본 뒤 드는 생각"
     },
     {
      "blog": "socjames77_",
@@ -20867,22 +20620,27 @@
      "title": "GNC 밀크씨슬 골드 성분과 함량은? 실리마린 130mg부터 섭취 방법까지 정리"
     },
     {
+     "blog": "ilsangdiary7072",
+     "age_days": 14,
+     "title": "GNC밀크씨슬 고르기 전 고민"
+    },
+    {
+     "blog": "vqlqp46458",
+     "age_days": 14,
+     "title": "GNC밀크씨슬 챙기면서 한 고민"
+    },
+    {
      "blog": "paxfwa8717",
      "age_days": 14,
      "title": "GNC밀크씨슬1300 비교해 본 생각"
-    },
-    {
-     "blog": "tangjin__jam",
-     "age_days": 28,
-     "title": "GNC밀크씨슬 내돈내산 2개월 후기 40대 애주가도 효과본 간건강 관리 루틴"
     }
    ],
    "median_age_days": 14,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 8546,
-   "shop_y": 2063,
-   "ad_y": 2365,
+   "first_blog_y": 8491,
+   "shop_y": 2179,
+   "ad_y": 2443,
    "shop_above_blog": true
   },
   "일본마운자로구매": {
@@ -24918,51 +24676,51 @@
    "shop_above_blog": true
   },
   "솔잎증류농축액": {
-   "checked_at": "2026-12-08T18:45:03.293Z",
+   "checked_at": "2026-12-15T06:42:55.391Z",
    "status": 200,
    "blog_top": [
     {
-     "blog": "jamijamy",
+     "blog": "lovelymmmmee",
      "age_days": 1,
-     "title": "솔잎증류농축액과 바나바잎 추출물 차이, 혈당 관리할 때 같이 먹어도 될까?"
+     "title": "식후 2시간 정상 혈당 수치 관리법? 솔잎 농축액 효능 혈액정화 더파인프리미엄"
     },
     {
-     "blog": "smartspoon",
-     "age_days": 1,
-     "title": "더 파인 프리미엄 후기 가격 성분, 검진에서 혈당 얘기 듣고 50대가 먼저 챙긴 이유 (솔잎증류농축...."
+     "blog": "levea_daybook",
+     "age_days": 4,
+     "title": "더파인프리미엄 가격 솔잎증류농축액 효능과 혈당 관리 전 확인할 사항"
     },
     {
-     "blog": "jongsuk0398",
-     "age_days": 1,
-     "title": "더파인프리미엄 솔잎농축액 가격 효능 혈당 관리가 달랐던 이유"
+     "blog": "onjeonnharu",
+     "age_days": 0,
+     "title": "천비솔 원료 솔잎증류농축액, 하루 1,350mg은 무슨 뜻일까?"
     },
     {
-     "blog": "rowon1232",
+     "blog": "comsoen99",
+     "age_days": 1,
+     "title": "더파인프리미엄 가격 효과 신애라 혈당 관리 더파인솔잎농축액 내돈내산 섭취 리얼 후기"
+    },
+    {
+     "blog": "hamyundenda",
      "age_days": 3,
-     "title": "더파인 프리미엄 솔잎농축액 후기 섭취방법 가격 ( + 최저가 구매처 ) 혈당관리 식단! “매일 먹는 ...."
+     "title": "더파인프리미엄 가격 효능 성분 후기 신애라 혈당 영양제 (솔잎증류농축액 먹는법)"
     },
     {
-     "blog": "safosin",
-     "age_days": 3,
-     "title": "추워질수록 천비솔을 찾는다면? 솔잎증류농축액과 겨울 건강 루틴"
-    },
-    {
-     "blog": "ays3258",
+     "blog": "mwncgbouqj48321",
      "age_days": 1,
-     "title": "공복혈당수치 높게 나왔다면 혈당정상수치는 얼마일까? 더파인프리미엄"
+     "title": "더파인프리미엄 가격 솔잎농축액 효능, 혈당 관리 고민하며 알아본 솔직 후기"
     },
     {
-     "blog": "kej1004v",
+     "blog": "yuri2046",
      "age_days": 1,
-     "title": "식후 혈당 스파이크 낮춰주는 방법으로 선택한 더파인프리미엄"
+     "title": "신애라 솔잎 영양제, 더파인 프리미엄 가격 솔잎증류농축액 효능!"
     }
    ],
    "median_age_days": 1,
    "fresh_30d": 5,
    "my_rank": null,
-   "first_blog_y": 8333,
+   "first_blog_y": 8104,
    "shop_y": 376,
-   "ad_y": 2154,
+   "ad_y": 2140,
    "shop_above_blog": true
   },
   "콘트라겐정": {
@@ -28497,6 +28255,102 @@
    "shop_y": null,
    "ad_y": null,
    "shop_above_blog": false
+  },
+  "여주반려마루": {
+   "checked_at": "2026-12-15T06:42:20.807Z",
+   "status": 200,
+   "blog_top": [
+    {
+     "blog": "gyeonggi_gov",
+     "age_days": null,
+     "title": "[기회기자단] 한 가족이 되어 다시 찾은 산책길… 반려마루 여주 입양가족 홈커밍데이"
+    },
+    {
+     "blog": "kimsua226",
+     "age_days": 3,
+     "title": "전현무 여주 반려마루 유기견 유기묘 보호소, 강아지 고양이 봉사활동부터 위치 입양 절차까지"
+    },
+    {
+     "blog": "kl1106",
+     "age_days": 2,
+     "title": "전현무 강아지 순무 견종은? 여주 반려마루 유기견 보호소 어디?"
+    },
+    {
+     "blog": "kimsua226",
+     "age_days": 3,
+     "title": "이주승 어머니 여주반려마루에서 유기견 입양, 펫로스증후군 딛고 보호소 봉사활동에서 만난 푸...."
+    },
+    {
+     "blog": "sangja88",
+     "age_days": 21,
+     "title": "\"입양한 아이랑 같이 걸어요\" 유기견 입양가족 300팀이 오늘 반려마루 여주에 모입니다"
+    },
+    {
+     "blog": "kimhansol1",
+     "age_days": 1,
+     "title": "여주 반려마루 힐링파크 후기, 토이푸들 연탄이·목탄이 실컷 뛰고 온 날 (입장료·주차·이용 팁)"
+    },
+    {
+     "blog": "mangilbo",
+     "age_days": 1,
+     "title": "여주 유기견 보호소 반려마루 입양과 봉사 전 확인할 것"
+    }
+   ],
+   "median_age_days": 3,
+   "fresh_30d": 4,
+   "my_rank": null,
+   "first_blog_y": 1592,
+   "shop_y": null,
+   "ad_y": null,
+   "shop_above_blog": false
+  },
+  "금정산성흑염소": {
+   "checked_at": "2026-12-15T06:43:57.093Z",
+   "status": 200,
+   "blog_top": [
+    {
+     "blog": "lemoni23",
+     "age_days": 33,
+     "title": "2026.11.13."
+    },
+    {
+     "blog": "50-2ndchance",
+     "age_days": 33,
+     "title": "2026.11.13."
+    },
+    {
+     "blog": "mik017",
+     "age_days": 2,
+     "title": "금정산성 자봉산장 내돈내산, 반찬부터 다 맛있는 오리숯불고기"
+    },
+    {
+     "blog": "geumseong_official",
+     "age_days": 3,
+     "title": "금정산성 금성, 우리가 차리는 음식과 전하고 싶은 이야기"
+    },
+    {
+     "blog": "pretty4415",
+     "age_days": 4,
+     "title": "부산 금정산성 맛집 금성 금정산성본점 가족외식하기 좋은 보양식 전문점"
+    },
+    {
+     "blog": "sjeixn",
+     "age_days": 14,
+     "title": "부산 금정산성 맛집 금성 금정산성본점, 가족외식하기 좋은 금정구 맛집"
+    },
+    {
+     "blog": "ddotjiddatjijjomjjom",
+     "age_days": 28,
+     "title": "생생정보 말자 할매 오리불고기·오리백숙 맛집｜부산 금정산성 동백가든 메뉴 가격 가족 외식 추...."
+    }
+   ],
+   "median_age_days": 4,
+   "fresh_30d": 3,
+   "my_rank": null,
+   "first_blog_y": 7566,
+   "shop_y": 139,
+   "ad_y": 381,
+   "shop_above_blog": true
   }
  }
 }
