@@ -1,17 +1,83 @@
 {
-  "updated_at": "2026-12-25 10:10",
+  "updated_at": "2026-12-25 17:41",
   "today_count": 7,
   "count": 149,
   "items": [
     {
+      "keyword": "코엔 삼백초",
+      "search_volume": 5670,
+      "comp_idx": "중간",
+      "seed": "삼백초",
+      "is_hot_badge": false,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-12-25",
+      "seen_count": 29,
+      "today": true
+    },
+    {
       "keyword": "강주은 올리브오일",
       "search_volume": 910,
       "comp_idx": "중간",
-      "seed": "올리브오일",
+      "seed": "건강 관리 비결",
       "is_hot_badge": false,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-25",
-      "seen_count": 8,
+      "seen_count": 9,
+      "today": true
+    },
+    {
+      "keyword": "장나라 비타민",
+      "search_volume": 220,
+      "comp_idx": "낮음",
+      "seed": "연예인 영양제",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-25",
+      "seen_count": 55,
+      "today": true
+    },
+    {
+      "keyword": "장윤정 갱년기",
+      "search_volume": 100,
+      "comp_idx": "낮음",
+      "seed": "장 건강 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "seen_count": 11,
+      "today": true
+    },
+    {
+      "keyword": "허각 감량",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "다이어트 근황",
+      "is_hot_badge": false,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-25",
+      "seen_count": 23,
+      "today": true
+    },
+    {
+      "keyword": "한가인 알부민",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "글루타치온 주사",
+      "is_hot_badge": false,
+      "first_seen": "2026-09-29",
+      "last_seen": "2026-12-25",
+      "seen_count": 106,
+      "today": true
+    },
+    {
+      "keyword": "이경규 탈모",
+      "search_volume": 30,
+      "comp_idx": "낮음",
+      "seed": "탈모 고백",
+      "is_hot_badge": false,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-25",
+      "seen_count": 19,
       "today": true
     },
     {
@@ -23,62 +89,7 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-25",
       "seen_count": 42,
-      "today": true
-    },
-    {
-      "keyword": "장나라 비타민",
-      "search_volume": 220,
-      "comp_idx": "낮음",
-      "seed": "연예인 영양제",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-25",
-      "seen_count": 54,
-      "today": true
-    },
-    {
-      "keyword": "장윤정 갱년기",
-      "search_volume": 100,
-      "comp_idx": "낮음",
-      "seed": "장 건강 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "seen_count": 10,
-      "today": true
-    },
-    {
-      "keyword": "허각 감량",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "다이어트 근황",
-      "is_hot_badge": false,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-25",
-      "seen_count": 22,
-      "today": true
-    },
-    {
-      "keyword": "한가인 알부민",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "글루타치온 주사",
-      "is_hot_badge": false,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-12-25",
-      "seen_count": 105,
-      "today": true
-    },
-    {
-      "keyword": "이경규 탈모",
-      "search_volume": 30,
-      "comp_idx": "낮음",
-      "seed": "탈모 고백",
-      "is_hot_badge": false,
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-25",
-      "seen_count": 18,
-      "today": true
+      "today": false
     },
     {
       "keyword": "통풍 원인",
@@ -111,17 +122,6 @@
       "first_seen": "2026-08-20",
       "last_seen": "2026-12-24",
       "seen_count": 13,
-      "today": false
-    },
-    {
-      "keyword": "코엔 삼백초",
-      "search_volume": 6340,
-      "comp_idx": "중간",
-      "seed": "삼백초",
-      "is_hot_badge": false,
-      "first_seen": "2026-10-16",
-      "last_seen": "2026-12-21",
-      "seen_count": 28,
       "today": false
     },
     {
