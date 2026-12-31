@@ -1045,6 +1045,46 @@
       "added": "2026-12-24",
       "last_active": "2026-12-31",
       "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "호로파",
+      "category": "영양제",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-31",
+      "last_active": "2026-12-31",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "레몬즙",
+      "category": "비만치료제",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-31",
+      "last_active": "2026-12-31",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "베타글루칸",
+      "category": "피부관리",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-31",
+      "last_active": "2026-12-31",
+      "consecutive_dormant_weeks": 0
+    },
+    {
+      "keyword": "동전파스",
+      "category": "일반의약품",
+      "status": "watch",
+      "source": "auto",
+      "parent": null,
+      "added": "2026-12-31",
+      "last_active": "2026-12-31",
+      "consecutive_dormant_weeks": 0
     }
   ]
 }
